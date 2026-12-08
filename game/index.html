@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<title>Breakwater Cup</title>
+</head>
+<body>
+<main class="broadcast">
+  <header class="masthead">
+    <div class="brand"><span class="mark" aria-hidden="true">≋</span><div><strong>BREAKWATER CUP</strong><small>PIER 06 STADIUM</small></div></div>
+    <div class="scoreboard" aria-label="Match scoreboard">
+      <div class="club home"><i></i><span>JETTY <b>RANGERS</b></span></div>
+      <div class="digits"><output id="score">0 : 0</output><time id="clock">00:00</time></div>
+      <div class="club away"><i></i><span>EMBER <b>ATHLETIC</b></span></div>
+    </div>
+    <div class="options"><button id="sound" aria-pressed="true">Sound on</button><button id="pause" disabled>Pause</button></div>
+  </header>
+  <section class="arena" aria-label="Pier 06 Stadium">
+    <canvas id="game" width="1280" height="620" aria-label="Soccer pitch. Jetty Rangers attack the right goal."></canvas>
+    <div class="match-state" id="phase">PRE-MATCH</div>
+    <div class="toast" id="toast" hidden></div>
+    <div class="panel" id="panel">
+      <p id="panel-tag">PIER 06 STADIUM</p>
+      <h1 id="panel-title">Breakwater<br>Cup</h1>
+      <p id="panel-copy">Lead Jetty Rangers to victory in a three-minute harbor derby.</p>
+      <button id="confirm">Kick off <span>↵</span></button>
+    </div>
+  </section>
+  <footer>
+    <div class="fitness"><div><strong id="player">09 · REEF</strong><span id="role">FORWARD</span></div><div class="meter" id="stamina" role="meter" aria-label="Stamina" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><b></b></div></div>
+    <div class="controls">
+      <span><kbd>WASD</kbd> Move</span><span><kbd>Shift</kbd> Sprint</span><span><kbd>Click</kbd> Pass / Press</span>
+      <span><kbd>Hold Space</kbd> Shoot</span><span><kbd>Q</kbd> Switch</span>
+    </div>
+  </footer>
+  <p id="status" class="sr-only" role="status"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
